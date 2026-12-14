@@ -30,7 +30,7 @@
     "@backstage/plugin-permission-backend": "^0.7.6",
     "@backstage/plugin-permission-backend-module-allow-all-policy": "^0.2.14",
     "@backstage/plugin-proxy-backend": "^0.6.8",
-    "@backstage/plugin-scaffolder-backend": "^3.0.1",
+    "@backstage/plugin-scaffolder-backend": "^4.3.1",
     "@backstage/plugin-scaffolder-backend-module-github": "^0.9.2",
     "@backstage/plugin-search-backend": "^2.0.8",
     "@backstage/plugin-search-backend-module-catalog": "^0.3.10",
